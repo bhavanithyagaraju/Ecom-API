@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECom-API", "ECom-API.csproj", "{D28EE675-A1B3-43E3-8E0C-0A4838F25BA3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D28EE675-A1B3-43E3-8E0C-0A4838F25BA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D28EE675-A1B3-43E3-8E0C-0A4838F25BA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D28EE675-A1B3-43E3-8E0C-0A4838F25BA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D28EE675-A1B3-43E3-8E0C-0A4838F25BA3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0DCBAAED-2305-457A-8DEF-4C42ED0E8851}
+	EndGlobalSection
+EndGlobal
